@@ -1,0 +1,33 @@
+input{
+    padding: 8px;
+    width: 200px;
+    margin : 10px 0;
+    border-radius: 20px;
+    border: none;
+    background-color: lightgray;
+}
+
+fieldset{
+    margin: 40px 0;
+}
+
+select option{
+    padding: 18px;
+    background-color: red;
+}
+
+
+.form-btn{
+    padding: 7px;
+    width: 80px;
+    background-color: orange;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    color: white;
+}
+
+.form-btn:hover{
+    padding: 10px;
+    background-color: rgb(122, 81, 5);
+}
